@@ -11,15 +11,8 @@ if(es_vip):
 else: 
     total = subtotal
 print (f"su nombre es {nombre}")
-print(f"")
-
-
-
-
-
-
-
-
+print ("alo")
+    
 
 
 
